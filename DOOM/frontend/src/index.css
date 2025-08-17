@@ -1,0 +1,17 @@
+/* KPI card styles */
+.kpi-card {
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  padding: 1rem;
+  background: linear-gradient(to right, #0284c7, #4f46e5);
+  color: #fff;
+}
+.kpi-title {
+  font-size: 0.875rem;
+  opacity: 0.9;
+}
+.kpi-value {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 0.5rem;
+}

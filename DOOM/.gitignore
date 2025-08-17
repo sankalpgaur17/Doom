@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv/
+doom_env/
+
+# Node
+node_modules/
+dist/
+.env.local
+.env.development
+.env.production
+
+# OS
+.DS_Store
+Thumbs.db
